@@ -22,6 +22,10 @@
       "package": "com.zahraramadhani.rehue",
       "blockedPermissions": [
         "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ]
     },
     "web": {
@@ -63,6 +67,12 @@
     ],
     "experiments": {
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "cbcd28d9-fd19-43e3-aff3-5bc93eafd808"
+      }
     }
   }
 }
