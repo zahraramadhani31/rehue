@@ -4,6 +4,14 @@ Aplikasi lemari pakaian pintar untuk Android, dibuat dengan React Native (Expo) 
 
 Dibuat oleh Zahra Ramadhani Putri.
 
+**Coba versi web:** https://rehue.expo.app
+
+| Beranda | Lemari | Palet warna | Statistik |
+|---|---|---|---|
+| ![Beranda dengan ide outfit](docs/beranda.png) | ![Lemari berisi pakaian](docs/lemari.png) | ![Pilihan palet warna](docs/palet.png) | ![Statistik pemakaian](docs/statistik.png) |
+
+Gambar di atas memakai data contoh.
+
 ReHue membantu mengelola pakaian, menemukan palet warna yang cocok, menyusun outfit dengan Rule-Based Filtering, dan mendonasikan pakaian yang sudah lama tidak dipakai.
 
 | Bagian | Status |
@@ -30,6 +38,10 @@ Pesan `Project is incompatible with this version of Expo Go` berarti versi Expo 
 Kalau HP tidak tersambung, hentikan dengan `Ctrl + C`, lalu coba `npx expo start --tunnel`.
 
 Tes hitungannya: `npm test`.
+
+Membuat `.apk`: `npx eas-cli@latest build -p android --profile preview`.
+
+Memperbarui versi web: `npx expo export -p web`, lalu `npx eas-cli@latest deploy --prod`.
 
 ## Isi folder
 
@@ -92,9 +104,15 @@ Selfie hanya diproses di HP dan tidak disimpan. Hasilnya panduan gaya, bukan uku
 
 Pakaian, foto, dan catatan disimpan di HP. Yang dikirim ke internet hanya titik tengah kota yang dipilih, ke Open-Meteo. GPS hanya dibaca saat tombolnya ditekan, untuk mencari kota terdekat, dan titiknya tidak disimpan. File cadangan dibuat hanya saat diminta, dan pengguna sendiri yang memilih tempat menyimpannya. Aplikasi ini tidak memakai API key.
 
-## Belum diuji
+## Pengujian
 
-- Build `.apk`.
+Sudah dicoba di HP Android: `.apk` terpasang, data tetap tersimpan, analisis warna, dan cuaca.
+
+Belum diuji:
+
+- Notifikasi pengingat di jam yang dipilih.
+- Mencadangkan dan memulihkan foto di HP.
+- Versi web di iPhone. Di versi web, pengingat tidak tersedia dan ruang penyimpanan foto terbatas.
 - Pembaca layar TalkBack.
 
 ## Inspirasi
