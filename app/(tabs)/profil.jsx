@@ -4,6 +4,7 @@ import { useRouter } from 'expo-router';
 import AppText from '../../components/AppText.jsx';
 import BackupSetting from '../../components/BackupSetting.jsx';
 import Button from '../../components/Button.jsx';
+import Credit from '../../components/Credit.jsx';
 import NameField from '../../components/NameField.jsx';
 import Page from '../../components/Page.jsx';
 import DrapingPhoto from '../../components/DrapingPhoto.jsx';
@@ -16,7 +17,7 @@ import { openLink } from '../../utils/links.js';
 
 export default function ProfilePage() {
   const router = useRouter();
-  const { data, update, reset, notify } = useWardrobe();
+  const { data, reset } = useWardrobe();
   const palette = getPalette(data.palette);
   const count = data.items.filter((item) => item.status === 'active').length;
   const wears = data.items.reduce((sum, item) => sum + item.wornDates.length, 0);
@@ -80,6 +81,8 @@ export default function ProfilePage() {
         <AppText muted>Menghapus semua isi ReHue di HP ini.</AppText>
         <Button label="Hapus semua data" kind="danger" onPress={askReset} style={styles.reset} />
       </View>
+
+      <Credit />
     </Page>
   );
 }

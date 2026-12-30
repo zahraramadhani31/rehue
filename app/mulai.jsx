@@ -4,6 +4,7 @@ import { Image, StyleSheet, TextInput, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import AppText from '../components/AppText.jsx';
 import Button from '../components/Button.jsx';
+import Credit from '../components/Credit.jsx';
 import Page from '../components/Page.jsx';
 import { colors, fonts } from '../components/theme.js';
 import { useWardrobe } from '../context/WardrobeContext.jsx';
@@ -59,6 +60,7 @@ export default function StartPage() {
           </View>
         </>
       )}
+      <Credit />
     </Page>
   );
 }
